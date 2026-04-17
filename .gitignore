@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Environments (users may accidentally commit)
+.env
+.env.local
+.env.*.local
+
+# Node (in case kit is used alongside a Node project)
+node_modules/
+
+# tmux
+.tmux.conf.local
